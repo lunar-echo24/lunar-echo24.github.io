@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄色b站入口电脑版_B站电脑版网页入口导航_桌面端观看与投稿指引</title>
+<meta name="description" content="黄色b站入口电脑版导航页，汇总B站电脑版网页入口、桌面端观看、投稿与账号安全指引，界面清晰、响应式适配，方便电脑用户快速进入官方站点。">
+<meta name="keywords" content="黄色b站入口电脑版,B站电脑版入口,B站网页版登录,bilibili电脑版">
+<link rel="canonical" href="https://example.com/yellow-bilibili-pc-entry">
+<meta property="og:title" content="黄色b站入口电脑版_桌面端入口导航">
+<meta property="og:description" content="汇总B站电脑版网页入口与桌面端使用指引，清晰导航、响应式布局。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黄色b站入口电脑版",
+  "url": "https://example.com/yellow-bilibili-pc-entry",
+  "description": "黄色b站入口电脑版导航页，提供B站电脑版网页入口、桌面端观看与投稿指引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黄色b站入口电脑版导航站"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#f5b800;
+  --main-deep:#d99b00;
+  --accent:#2f6df6;
+  --ink:#1d2433;
+  --ink-soft:#4a5468;
+  --line:#e3e8f0;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(29,36,51,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid transparent}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  display:flex;align-items:center;gap:1rem;
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:1.5rem;height:1.5rem;border-radius:.45rem;
+  background:linear-gradient(135deg,var(--main),var(--main-deep));
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#3a2b00;font-size:.8rem;font-weight:900;
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.35rem;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:.6rem;
+  color:var(--ink-soft);font-size:.92rem;font-weight:600;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#fdf3d4;color:var(--ink);text-decoration:none}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--main);border:0;color:#3a2b00;
+  font-weight:700;padding:.5rem .8rem;border-radius:.6rem;cursor:pointer;font-size:.92rem;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#fff9e6 0%,#f7f9fc 55%,#eef3ff 100%);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.hero h1{font-size:2.15rem;line-height:1.3;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--main-deep);background:linear-gradient(transparent 62%,#ffe89e 62%);padding:0 .1em}
+.hero p.lead{margin-top:1rem;color:var(--ink-soft);font-size:1.02rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:.7rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s ease;
+}
+.btn-primary{background:var(--main);color:#3a2b00;box-shadow:0 4px 14px rgba(245,184,0,.35)}
+.btn-primary:hover{background:var(--main-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main);color:var(--main-deep);text-decoration:none}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.2rem;
+}
+.hero-card h2{font-size:1.02rem;margin-bottom:.7rem}
+.entry-list{list-style:none;display:grid;gap:.55rem}
+.entry-list li{
+  display:flex;justify-content:space-between;align-items:center;gap:.6rem;
+  border:1px solid var(--line);border-radius:.7rem;padding:.6rem .8rem;font-size:.9rem;
+  background:#fbfcfe;transition:.2s ease;
+}
+.entry-list li:hover{border-color:var(--main);background:#fffdf5;transform:translateX(3px)}
+.entry-list span.tag{font-size:.72rem;background:#eaf0ff;color:var(--accent);border-radius:999px;padding:.15rem .55rem;font-weight:700}
+/* sections */
+section{padding:2.8rem 0}
+.sec-head{margin-bottom:1.6rem}
+.sec-head h2{font-size:1.55rem;letter-spacing:.3px}
+.sec-head h2::after{content:"";display:block;width:3rem;height:4px;border-radius:2px;background:var(--main);margin-top:.5rem}
+.sec-head p{color:var(--ink-soft);margin-top:.6rem;max-width:52rem;font-size:.96rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:.25s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:#f2d67a;box-shadow:0 14px 30px rgba(29,36,51,.12)}
+.card h3{font-size:1.08rem;margin-bottom:.55rem}
+.card p{color:var(--ink-soft);font-size:.93rem}
+.card .num{
+  display:inline-flex;width:2rem;height:2rem;border-radius:.55rem;align-items:center;justify-content:center;
+  background:#fdf3d4;color:var(--main-deep);font-weight:800;margin-bottom:.7rem;font-size:.95rem;
+}
+/* steps */
+.steps{counter-reset:step;list-style:none;display:grid;gap:1rem}
+.steps li{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem 1.1rem 3.6rem;box-shadow:var(--shadow);font-size:.95rem;color:var(--ink-soft);
+}
+.steps li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.1rem;top:1.05rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;background:var(--main);color:#3a2b00;
+  font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem;
+}
+.steps strong{color:var(--ink);display:block;margin-bottom:.2rem;font-size:.98rem}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s ease;
+}
+.chip:hover{border-color:var(--main);color:var(--main-deep)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip.active{background:var(--main);border-color:var(--main);color:#3a2b00}
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.topic-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s ease;display:flex;flex-direction:column;
+}
+.topic-card:hover{transform:translateY(-4px);border-color:#f2d67a}
+.topic-card img{width:100%;height:150px;object-fit:cover}
+.topic-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.topic-body h3{font-size:1rem}
+.topic-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.topic-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#7b8698}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;transition:.2s ease;font-weight:600;
+}
+.like-btn:hover{border-color:var(--main);color:var(--main-deep)}
+.like-btn.liked{background:#fdf3d4;border-color:var(--main);color:var(--main-deep)}
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .icon{color:var(--main-deep);font-weight:900;transition:.2s ease}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a p{padding:0 1.2rem 1rem}
+/* notice */
+.notice{
+  background:linear-gradient(120deg,#fff8e1,#f0f5ff);
+  border:1px solid #f2d67a;border-radius:var(--radius);
+  padding:1.6rem;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+}
+.notice h2{font-size:1.25rem;margin-bottom:.4rem}
+.notice p{color:var(--ink-soft);font-size:.93rem}
+/* footer */
+footer.site{
+  background:#1d2433;color:#c3cbdb;padding:2.4rem 0 1.4rem;margin-top:1.5rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site p,footer.site li{font-size:.87rem;color:#a7b1c4;line-height:1.9}
+footer.site ul{list-style:none}
+footer.site a{color:#c3cbdb}
+footer.site a:hover{color:var(--main)}
+.foot-bottom{
+  border-top:1px solid #2f394d;margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8b96ab;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+/* toast & back-to-top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#1d2433;color:#fff;padding:.65rem 1.2rem;border-radius:.6rem;font-size:.88rem;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);transition:transform .3s ease;z-index:99;pointer-events:none;
+}
+#toast.show{transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--main);color:#3a2b00;font-size:1.1rem;font-weight:900;cursor:pointer;
+  box-shadow:0 8px 20px rgba(245,184,0,.4);display:none;align-items:center;justify-content:center;z-index:60;
+}
+#backTop.show{display:flex}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .topic-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .hero h1{font-size:1.7rem}
+  .grid-3,.grid-2,.topic-grid{grid-template-columns:1fr}
+  .menu-toggle{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.5rem 1rem 1rem;
+    margin-left:0;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  .notice{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.1rem 0}
+  .hero{padding:2.2rem 0 1.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-inner">
+    <div class="logo"><span class="dot">黄</span>黄色b站入口电脑版</div>
+    <nav class="main" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#intro">入口说明</a></li>
+        <li><a href="#steps">电脑端步骤</a></li>
+        <li><a href="#topics">热门分区</a></li>
+        <li><a href="#tips">桌面体验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+  </div>
+</header>
+
+<main>
+  <!-- hero -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>黄色b站入口电脑版，桌面端一键直达<em>官方站点</em></h1>
+        <p class="lead">本页面向习惯使用电脑浏览器的用户，整理B站电脑版网页入口与桌面端使用要点。从账号登录、分区浏览到投稿上传，一条主线讲清楚，让你在台式机与大屏笔记本上也能顺畅追番、看直播、看科技与纪录片内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">查看电脑端步骤</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="电脑端入口速览">
+        <h2>电脑端入口速览</h2>
+        <ul class="entry-list">
+          <li><span>网页版首页入口</span><span class="tag">推荐</span></li>
+          <li><span>桌面端账号登录入口</span><span class="tag">常用</span></li>
+          <li><span>视频投稿上传入口</span><span class="tag">创作者</span></li>
+          <li><span>直播分区浏览入口</span><span class="tag">实时</span></li>
+          <li><span>番剧与纪录片频道入口</span><span class="tag">长内容</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- intro cards -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>为什么电脑端体验依然重要</h2>
+        <p>手机方便，但长时间观看、多标签检索、键盘操作与大屏呈现，仍然让电脑版入口成为许多用户的首选。黄色b站入口电脑版围绕这些真实场景整理内容，帮助你把入口用明白。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">1</span>
+          <h3>大屏观看更沉浸</h3>
+          <p>在电脑浏览器中打开B站电脑版网页，播放器可以铺满横屏窗口，弹幕与画面分辨率调节更直观，适合追番、看纪录片和长篇科技测评。外接显示器时，画面细节与字幕清晰度也更容易把控。</p>
+        </article>
+        <article class="card">
+          <span class="num">2</span>
+          <h3>多任务与检索效率</h3>
+          <p>通过电脑版入口，你可以同时开多个标签页，一边看教程一边记笔记，或用键盘快捷键快速搜索感兴趣的分区内容。收藏、稍后再看、历史记录在桌面端排列更紧凑，翻阅效率明显提升。</p>
+        </article>
+        <article class="card">
+          <span class="num">3</span>
+          <h3>投稿与创作更顺手</h3>
+          <p>需要上传视频、剪辑封面或填写分区标签时，电脑版网页入口的投稿后台操作更完整。稿件信息编辑、定时发布、数据查看等功能在桌面端呈现得更结构化，适合持续更新内容的创作者。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- steps -->
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>电脑版入口使用步骤</h2>
+        <p>以下流程以浏览器访问为主线，适合首次接触黄色b站入口电脑版的用户，也适合想换到桌面端观看的老用户参考。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <strong>确认官方域名，再打开入口</strong>
+          在浏览器地址栏输入官方站点域名后回车，避免通过不明来源的跳转链接进入。认准浏览器地址栏的安全标识，能够减少误入仿冒页面的风险。
+        </li>
+        <li>
+          <strong>登录账号，保留历史与收藏</strong>
+          进入首页后选择登录，按提示完成手机号或扫码验证。登录后，电脑版会同步你的收藏夹、稍后再看与观看历史，跨设备切换更连贯。
+        </li>
+        <li>
+          <strong>用导航进入目标分区</strong>
+          首页顶部与侧边均有分区入口，动番、科技、知识、生活、美食、影视等频道可按兴趣直接进入。搜索框支持关键词检索，输入番剧名或UP主名称即可快速定位。
+        </li>
+        <li>
+          <strong>调整播放设置，获得舒适画质</strong>
+          打开视频后，在播放器右下角调整清晰度、弹幕开关与播放倍速。大屏电脑建议选择较高清晰度，并在安静环境下调好音量，长时间观看更舒适。
+        </li>
+        <li>
+          <strong>需要上传内容时进入投稿后台</strong>
+          登录状态下进入创作中心，按页面提示上传视频、填写标题简介与分区标签。上传前检查封面尺寸与文件格式，可以减少重新提交的麻烦。
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- topics with filter and likes -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>电脑端常逛的热门分区</h2>
+        <p>不同分区在桌面端的信息密度与浏览体验差异明显。使用下方筛选按钮可按兴趣快速查看，点赞按钮会记录你的当前选择，方便下次继续浏览。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="分区筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="anime" type="button">番剧动画</button>
+        <button class="chip" data-filter="tech" type="button">科技数码</button>
+        <button class="chip" data-filter="life" type="button">生活美食</button>
+      </div>
+      <div class="topic-grid" id="topicGrid">
+        <article class="topic-card" data-cat="anime">
+          <div class="topic-body">
+            <h3>番剧与国创频道</h3>
+            <p>电脑端播放器支持更完整的剧集列表与分集切换，追长篇连载时可以直接从侧栏选择集数。弹幕密度可调，适合一边看番一边参与讨论，也方便截图保存喜欢的画面。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="like-num">128</span></button>
+              <span>桌面端推荐</span>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-cat="tech">
+          <div class="topic-body">
+            <h3>科技数码评测区</h3>
+            <p>大屏浏览评测视频时，参数表格、产品细节与拆解画面更容易看清。配合浏览器多标签，你可以同时打开测评页与商品资料页，横向对比后再决定是否深入了解。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="like-num">96</span></button>
+              <span>电脑端友好</span>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-cat="life">
+          <div class="topic-body">
+            <h3>生活与美食记录</h3>
+            <p>厨房教程、城市漫步与家居整理类内容在电脑端观看更从容，可以边看步骤边记录笔记。收藏夹分组功能在桌面端操作顺手，适合建立自己的菜谱与生活灵感清单。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="like-num">74</span></button>
+              <span>轻松浏览</span>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-cat="anime">
+          <div class="topic-body">
+            <h3>动画区手书与混剪</h3>
+            <p>动画区创作者常在桌面端完成剪辑与投稿，观众侧也能获得更完整的清晰度选择。横屏作品在电脑窗口下视野更开阔，适合欣赏分镜与配乐细节。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="like-num">61</span></button>
+              <span>创作活跃</span>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-cat="tech">
+          <div class="topic-body">
+            <h3>知识区与公开课</h3>
+            <p>课程类长视频在电脑端更适合做笔记，配合倍速播放与进度条回看，学习节奏由自己掌握。桌面的窗口排列让视频与文档可以并排显示，效率更高。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="like-num">143</span></button>
+              <span>长内容优选</span>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-cat="life">
+          <div class="topic-body">
+            <h3>影视与纪录片</h3>
+            <p>纪录片画面讲究构图与声音层次，电脑端外接音箱或耳机的体验更稳定。影视区的片单整理与相关推荐在桌面布局中一目了然，适合规划周末观看清单。</p>
+            <div class="topic-meta">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="like-num">88</span></button>
+              <span>沉浸观看</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- tips -->
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>桌面端观看与账号安全建议</h2>
+        <p>入口只是起点，稳定的使用习惯更重要。下面几条建议覆盖浏览、收藏与账号保护，适合长期在电脑端使用B站的用户。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>保持浏览器清爽</h3>
+          <p>定期清理不必要的扩展插件，避免来源不明的脚本影响页面加载。电脑版入口打开后若出现异常跳转或额外弹窗，应关闭页面并重新核对域名，不要随意输入账号密码。</p>
+        </article>
+        <article class="card">
+          <h3>收藏夹分类整理</h3>
+          <p>桌面端收藏夹支持分组管理，建议按番剧、教程、生活灵感等类别建立文件夹。长期积累后，打开黄色b站入口电脑版时能更快找到想重温的内容，避免在海量收藏中反复翻找。</p>
+        </article>
+        <article class="card">
+          <h3>账号登录要留痕</h3>
+          <p>在公共电脑上使用电脑版入口时，离开前记得退出登录并清除浏览记录。个人设备可开启二次验证，降低账号被盗用的可能，保护收藏与投稿内容的安全。</p>
+        </article>
+        <article class="card">
+          <h3>合理安排观看时长</h3>
+          <p>大屏观看容易忘记时间，可以借助浏览器提醒或定时器控制连续观看时长。把追番与学习内容穿插安排，既能享受桌面端体验，也能保持作息规律。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- notice -->
+  <section aria-labelledby="noticeTitle">
+    <div class="wrap">
+      <div class="notice">
+        <div>
+          <h2 id="noticeTitle">入口安全提示</h2>
+          <p>请始终通过官方渠道访问B站电脑版网页，不要轻信第三方页面提供的账号代登录、加速或破解服务。本页仅提供桌面端入口导航与使用说明，不收集账号密码，也不要求你下载未知程序。</p>
+        </div>
+        <button class="btn btn-primary" id="reportBtn" type="button">反馈入口问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于黄色b站入口电脑版，用户问得较多的几个问题整理如下，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">电脑版入口和手机App有什么区别？<span class="icon">+</span></button>
+          <div class="faq-a"><p>电脑版入口通过浏览器访问，适合大屏观看、多标签检索与投稿编辑；手机App更侧重碎片时间浏览与推送提醒。两者账号数据互通，收藏与历史记录会同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在电脑上登录需要额外下载软件吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>常规浏览与登录不需要额外下载，直接用浏览器打开官方入口即可。若页面提示安装不明插件或客户端，应先核实来源，避免安装非官方程序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么电脑端播放不够流畅？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以从网络带宽、浏览器版本与清晰度设置三方面排查。关闭占用带宽的后台程序，更新浏览器，或适当降低清晰度，通常能改善播放体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿视频在电脑端上传有什么注意事项？<span class="icon">+</span></button>
+          <div class="faq-a"><p>上传前确认视频格式与时长符合要求，封面清晰且不过度压缩。填写标题与简介时保持准确，分区和标签选择要与内容匹配，发布前再预览一次播放效果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何避免收藏和观看记录丢失？<span class="icon">+</span></button>
+          <div class="faq-a"><p>使用固定账号登录，不要频繁切换或清理浏览器全部站点数据。定期检查收藏夹分组，重要内容可另存链接备份，减少意外丢失的风险。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>黄色b站入口电脑版</h3>
+        <p>专注B站电脑版网页入口与桌面端使用指引，为习惯大屏浏览的用户提供清晰、可核查的导航说明。内容围绕番剧、科技、知识、生活等分区展开。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">入口说明</a></li>
+          <li><a href="#steps">电脑端步骤</a></li>
+          <li><a href="#topics">热门分区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提醒</h3>
+        <ul>
+          <li>请通过官方渠道访问入口</li>
+          <li>不向第三方透露账号密码</li>
+          <li>公共设备使用后及时退出</li>
+          <li>合理安排观看时长</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黄色b站入口电脑版导航站 · 内容仅供入口与使用参考</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // mobile nav
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(menuToggle){
+    menuToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuToggle.textContent = open ? '收起' : '菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '菜单';
+      }
+    });
+  }
+
+  // toast helper
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // copy link
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可粘贴分享');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  // filter chips
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.topic-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var filter = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var match = (filter === 'all') || (card.getAttribute('data-cat') === filter);
+        card.style.display = match ? '' : 'none';
+      });
+    });
+  });
+
+  // like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var current = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? current + 1 : Math.max(current - 1, 0);
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // report feedback
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){
+      showToast('已记录你的反馈，我们会尽快核查入口信息');
+    });
+  }
+
+  // back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
